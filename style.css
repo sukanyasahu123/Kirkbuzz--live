@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    text-align: center;
+}
+header {
+    background: #087f5b;
+    padding: 25px;
+}
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 16px;
+}
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+section {
+    background: #1e293b;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+h2 {
+    color: #38d9a9;
+    margin-bottom: 18px;
+}
+.live {
+    color: #ff4d4d;
+    font-weight: bold;
+    margin: 15px;
+}
+.score {
+    background: #0f172a;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+.score h1 {
+    font-size: 42px;
+    color: #ffd43b;
+}
+.score p {
+    margin-top: 10px;
+    color: #cbd5e1;
+}
+button {
+    background: #087f5b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 6px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover {
+    background: #20c997;
+    color: #101827;
+}
+.commentary ul {
+    list-style: none;
+    text-align: left;
+}
+.commentary li {
+    background: #0f172a;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+}
+input {
+    padding: 12px;
+    width: 180px;
+    border: none;
+    border-radius: 8px;
+    margin: 10px;
+    font-size: 15px;
+}
+.prediction {
+    border: 1px solid #20c997;
+}
+.ai-analysis {
+    border: 2px solid #845ef7;
+    background: #252044;
+}
+.ai-analysis h2 {
+    color: #b197fc;
+}
+#aiResult {
+    background: #17132e;
+    padding: 18px;
+    margin-top: 18px;
+    border-radius: 10px;
+    line-height: 1.6;
+    color: #e5dbff;
+}
+footer {
+    background: #087f5b;
+    padding: 20px;
+    margin-top: 30px;
+}
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+    main {
+        width: 94%;
+    }
+    section {
+        padding: 18px;
+    }
+ button {
+        width: 90%;
+        margin: 6px 0;
+    }
+}

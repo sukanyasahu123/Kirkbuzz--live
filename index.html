@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirkbuzz Live - Cricket Centre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>🏏 KIRKBUZZ LIVE</h1>
+    <p>Your Live Cricket Match Centre</p>
+</header>
+<main>
+    <!-- Live Match Score -->
+    <section class="match-card">
+        <h2>INDIA 🇮🇳 vs AUSTRALIA 🇦🇺</h2>
+        <p class="live">● LIVE MATCH</p>
+        <div class="score">
+            <h1 id="runs">156/3</h1>
+            <p>Overs: <span id="overs">18.2</span></p>
+        </div>
+        <p>India needs a strong finish!</p>
+        <button onclick="addRun(1)">+1 Run</button>
+        <button onclick="addRun(4)">+4 Runs</button>
+        <button onclick="addRun(6)">+6 Runs</button>
+        <button onclick="addWicket()">Wicket</button>
+    </section>
+    <!-- Live Commentary -->
+    <section class="commentary">
+        <h2>Live Commentary</h2>
+        <ul id="feed">
+            <li>18.2 - Match centre started!</li>
+        </ul>
+    </section>
+    <!-- Fan Prediction -->
+    <section class="prediction">
+        <h2>Fan Prediction</h2>
+        <p>How many runs will India score next over?</p>
+        <input
+            type="number"
+            id="prediction"
+            placeholder="Enter runs"
+        >
+        <button onclick="submitPrediction()">
+            Submit Prediction
+        </button>
+        <p id="predictionResult"></p>
+    </section>
+    <!-- AI Match Analysis -->
+    <section class="ai-analysis">
+        <h2>🤖 AI Match Analysis</h2>
+        <p>
+            Get insights about the current match performance.
+        </p>
+
+        <button onclick="analyzeMatch()">
+            Analyze Match
+        </button>
+        <p id="aiResult">
+            Click Analyze Match to see match analysis.
+        </p>
+    </section>
+</main>
+<footer>
+    <p>© 2026 Kirkbuzz Live Cricket Centre</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
